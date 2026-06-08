@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Perbaikan - Bengkel Sekawan Motor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Bengkel Sekawan Motor</div>
+        <div class="nav-links">
+            <a href="home.html">Kembali</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="login-container" style="max-width: 600px; margin-top: 20px;">
+            <header>
+                <h1>Form Order</h1>
+                <p>Silakan isi detail kendaraan dan keluhan Anda</p>
+            </header>
+
+            <form id="orderForm">
+                <div class="input-group">
+                    <label for="nama">Nama Pemilik</label>
+                    <input type="text" id="nama" placeholder="Contoh: Budi Santoso" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="kendaraan">Jenis & Model Kendaraan</label>
+                    <input type="text" id="kendaraan" placeholder="Contoh: Honda Vario 150" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="plat">Nomor Plat</label>
+                    <input type="text" id="plat" placeholder="Contoh: B 1234 ABC" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="keluhan">Detail Keluhan</label>
+                    <textarea id="keluhan" rows="4" placeholder="Jelaskan masalah kendaraan Anda..." required style="width: 100%; border-radius: 8px; border: 1px solid #dcdde1; padding: 12px;"></textarea>
+                </div>
+
+                <button type="button" onclick="kirimWA()" class="btn-login" style="background-color: #25d366;">
+                    Kirim via WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

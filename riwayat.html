@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riwayat Service - Bengkel Sekawan Motor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Bengkel Sekawan Motor</div>
+        <div class="nav-links">
+            <a href="home.html">Kembali</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="home-header">
+            <h1>Riwayat Perbaikan</h1>
+            <p>Daftar service kendaraan yang telah selesai dilakukan</p>
+        </header>
+
+        <div class="history-list">
+            <!-- Contoh Riwayat 1 -->
+            <div class="card history-card">
+                <div class="history-date">10 Mei 2024</div>
+                <div class="history-details">
+                    <h3>Honda Vario 150</h3>
+                    <p class="status selesai">Selesai</p>
+                    <hr>
+                    <p><strong>Keluhan:</strong> Ganti oli dan servis rutin.</p>
+                </div>
+            </div>
+
+            <!-- Contoh Riwayat 2 -->
+            <div class="card history-card">
+                <div class="history-date">15 April 2024</div>
+                <div class="history-details">
+                    <h3>Scoopy 2013</h3>
+                    <p class="status selesai">Selesai</p>
+                    <hr>
+                    <p><strong>Keluhan:</strong> Rem bunyi dan ganti kampas rem.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tombol Tambahan jika riwayat kosong -->
+        <div id="emptyMessage" style="display:none; text-align: center; margin-top: 50px;">
+            <p>Belum ada riwayat perbaikan.</p>
+            <a href="order.html" class="btn-login" style="display: inline-block; width: auto; margin-top: 15px; padding: 10px 20px;">Buat Order Pertama</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!-- Bagian di dalam body riwayat.html -->
+<div class="container">
+    <header class="home-header">
+        <h1 id="welcomeRiwayat">Riwayat Perbaikan</h1>
+        <p>Daftar service kendaraan yang telah Anda lakukan</p>
+    </header>
+
+    <!-- Tempat data riwayat akan muncul -->
+    <div id="historyList" class="history-list"></div>
+
+    <!-- Pesan jika riwayat masih kosong -->
+    <div id="emptyMessage" style="display:none; text-align: center; margin-top: 50px;">
+        <p>Belum ada riwayat perbaikan untuk akun ini.</p>
+        <a href="order.html" class="btn-login" style="display: inline-block; width: auto; margin-top: 15px; padding: 10px 20px;">Buat Order Pertama</a>
+    </div>
+</div>
